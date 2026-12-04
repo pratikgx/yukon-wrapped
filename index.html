@@ -15,13 +15,13 @@
 <meta name="twitter:image" content="https://pratikgx.github.io/yukon-wrapped/og.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <!-- Landing / username form -->
   <main id="landing" class="landing" hidden>
-    <div class="brand"><span class="logo-dot"></span> Yukon <b>Wrapped</b> <span class="yr">2026</span></div>
+    <div class="brand"><span class="logo" role="img" aria-label="Yukon"></span> Wrapped <span class="yr">2026</span></div>
     <h1>Your year of<br /><em>frontier research</em>,<br />unwrapped.</h1>
     <p class="muted">Every submission, every verifier verdict, every leaderboard climb — turned into a story.</p>
     <form id="form" class="unwrap">
@@ -40,6 +40,7 @@
   <!-- Story -->
   <section id="story" class="story" hidden>
     <div class="frame" id="frame">
+      <canvas id="cloud"></canvas>
       <div class="bars" id="bars"></div>
       <div class="topbar">
         <div class="who"><img id="avatarSmall" alt="" /><span id="whoName"></span></div>
@@ -57,7 +58,7 @@
   <!-- Recap / share -->
   <section id="recap" class="recap" hidden>
     <header class="recap-head">
-      <div class="brand"><span class="logo-dot"></span> Yukon <b>Wrapped</b> <span class="yr">2026</span></div>
+      <div class="brand"><span class="logo" role="img" aria-label="Yukon"></span> Wrapped <span class="yr">2026</span></div>
       <div class="head-actions">
         <button id="replay" class="ghost">▶ Watch story</button>
         <a id="yukonLink" class="ghost" target="_blank" rel="noopener">Yukon profile ↗</a>
@@ -91,7 +92,7 @@
       <span>@</span><input id="u2" placeholder="unwrap another solver" autocomplete="off" spellcheck="false" required />
       <button>Unwrap →</button>
     </form>
-    <footer class="muted">Built from public data at api.yukon.org · times shown in your local timezone · <span id="gen"></span></footer>
+    <footer><span class="logo" role="img" aria-label="Yukon"></span> Built from public data at api.yukon.org · times shown in your local timezone · <span id="gen"></span></footer>
   </section>
 
 <script src="app.js"></script>
